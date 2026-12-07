@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/hanhan8866/makefun-python-oneliner/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
 [![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/hanhan8866/makefun-python-oneliner/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
 
-A single line of Python that plays FizzBuzz from 1 to 100, using string multiplication and the `or` fallback to pick each answer.
+A single line of Python that draws a Sierpiński triangle from one bitwise rule, using AND to decide each cell.
 
-> print('\n'.join('Fizz' * (i % 3 == 0) + 'Buzz' * (i % 5 == 0) or str(i) for i in range(1, 101)))
+> print('\n'.join(''.join('#' if (x & y) == 0 else ' ' for x in range(32)) for y in range(32)))
 
 ## Run it
 
